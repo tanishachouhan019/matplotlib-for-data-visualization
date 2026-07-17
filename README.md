@@ -63,17 +63,7 @@ The goal of this repository is to build a strong foundation in creating professi
 ```
 Matplotlib/
 │
-├── 01_Introduction.ipynb
-├── 02_Line_Plot.ipynb
-├── 03_Canvas.ipynb
-├── 04_Subplots.ipynb
-├── 05_OOP_Interface.ipynb
-├── 06_Multiple_Axes.ipynb
-├── 07_Figure_Size_DPI.ipynb
-├── 08_Legends_Labels.ipynb
-├── 09_Line_Styles.ipynb
-├── 10_Axis_Limits.ipynb
-├── 11_Scatter_Histogram_Boxplot.ipynb
+├── Matplotlib.ipynb
 └── README.md
 ```
 
